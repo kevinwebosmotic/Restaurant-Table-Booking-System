@@ -6,6 +6,7 @@ import { AuthenticatedRequest } from "../interfaces/express.interface";
 export const register = async (req: Request, res: Response) => {
   try {
     console.log("h");
+    console.log("j");
     
     const user = await registerUser(req.body);
     const { password, refreshToken, ...userWithoutSensitiveData } = (user as any).toObject();
